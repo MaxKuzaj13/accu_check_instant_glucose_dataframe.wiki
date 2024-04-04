@@ -8,6 +8,7 @@ To get started with the Glucose Level Summary Generator, follow these steps:
 1. Clone the Repository: Clone the repository to your local machine using Git:
 
 `git clone https://github.com/MaxKuzaj13/accu_check_instant_glucose_dataframe/`
+
 Install Dependencies: Ensure you have Python 3 installed on your system. Install the required dependencies using pip:
 
 2. Install requirements
